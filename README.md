@@ -1,6 +1,6 @@
 # 💎 Clash 高质量节点优选报告
 
-> **更新时间**: 2026-11-29 23:24:13 (UTC)
+> **更新时间**: 2026-11-30 04:41:38 (UTC)
 > **筛选标准**: 文件 > 1KB 且 节点数 ≥ 5
 
 | 排名 | 订阅链接 | 节点估算 | 
@@ -12,7 +12,7 @@
 | 5 | `https://raw.githubusercontent.com/GMD170629/ermao-library/12b4262ba10843f72bbcb3009e3316eaaf150220/paofu.yaml` | 56 个 |
 | 6 | `https://raw.githubusercontent.com/TailendWong/nav/7df6563e8117706c9e10ff420838f66599f7cd36/shr.yaml` | 45 个 |
 | 7 | `https://raw.githubusercontent.com/Cyclince/Custom_rules/11e4489ea1f6c086d39da00abd159651f4d6a0f3/Clash/Override/Clash_Custom_Override.yaml` | 40 个 |
-| 8 | `https://raw.githubusercontent.com/echs-top/proxy/1612acdcfcd39323c18f1546fcdbd76717d92223/mihomo.yaml` | 39 个 |
+| 8 | `https://raw.githubusercontent.com/echs-top/proxy/6165a4fa0bb1c8fa5531093839c8d34a91b64050/mihomo.yaml` | 39 个 |
 | 9 | `https://raw.githubusercontent.com/huLter/Mihomo/9b9dcde6e83d06d7860cab0e4eed6a66f3027273/config.yaml` | 36 个 |
 | 10 | `https://raw.githubusercontent.com/lvbibir/clash/cc6a729fcd194717284c5801649938a9a54e9899/mihomo.yaml` | 35 个 |
 | 11 | `https://raw.githubusercontent.com/shidahuilang/SS-SSR-TG-iptables-bt/78e91488c48c615540b4d0c936e49461ce90bf67/meta.yaml` | 34 个 |
@@ -20,8 +20,8 @@
 | 13 | `https://raw.githubusercontent.com/jnlaoshu/MySelf/1beb9e9aa34f07e264eea4d9ad92c7aeeb465942/Mihomo/ClashVerge/Profile.yaml` | 26 个 |
 | 14 | `https://raw.githubusercontent.com/LingJingMaster/Clash-Rules/a7b087bf83382b70121a7a4cd5a8394cbe60d2d8/Clash.yaml` | 24 个 |
 | 15 | `https://raw.githubusercontent.com/logicrw/clash-rules/c8913eea8a7b8bdbdc14d0ead4c8a5bc0957882b/config/clash-verge.yaml` | 24 个 |
-| 16 | `https://raw.githubusercontent.com/qljsyph/ATAsst/0337032523dd9ebc2e40e960956a96495766c54e/config.yaml` | 21 个 |
-| 17 | `https://raw.githubusercontent.com/dalazhi/v2ray/1aff6654c6d77938de32abf1b0dfd1cd965db16b/tj1.yaml` | 21 个 |
+| 16 | `https://raw.githubusercontent.com/dalazhi/v2ray/1aff6654c6d77938de32abf1b0dfd1cd965db16b/tj1.yaml` | 21 个 |
+| 17 | `https://raw.githubusercontent.com/qljsyph/ATAsst/0337032523dd9ebc2e40e960956a96495766c54e/config.yaml` | 21 个 |
 | 18 | `https://raw.githubusercontent.com/coldwater-10/Vpnclashfa/2a654dc7a7a0990133b1e7f8626f265634691227/Archive/clash/GreenFish.yaml` | 20 个 |
-| 19 | `https://raw.githubusercontent.com/malikshi/open_clash/5c0143e16b2a2627d18594d21b016fe141e9bb39/main.yaml` | 19 个 |
-| 20 | `https://raw.githubusercontent.com/abbasdvd3/clash/9e9c4a2e6e9d500e1e08d6db71c7f221f9a5ad37/B.yaml` | 19 个 |
+| 19 | `https://raw.githubusercontent.com/abbasdvd3/clash/9e9c4a2e6e9d500e1e08d6db71c7f221f9a5ad37/B.yaml` | 19 个 |
+| 20 | `https://raw.githubusercontent.com/dqtx760/Proxyfree/369dc2356a01d6876462f39f02aa84f22a098f2f/Perfect-Rules/Clash_merge.yaml` | 19 个 |
