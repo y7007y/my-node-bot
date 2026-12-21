@@ -1,6 +1,6 @@
 # 💎 Clash 高质量节点优选报告
 
-> **更新时间**: 2026-12-20 20:49:34 (UTC)
+> **更新时间**: 2026-12-21 02:50:09 (UTC)
 > **筛选标准**: 文件 > 1KB 且 节点数 ≥ 5
 
 | 排名 | 订阅链接 | 节点估算 | 
@@ -11,7 +11,7 @@
 | 4 | `https://raw.githubusercontent.com/dalazhi/v2ray/8db768a0432253eb0e05cba0ec781dd46924ba64/nodes.yaml` | 75 个 |
 | 5 | `https://raw.githubusercontent.com/TailendWong/nav/7df6563e8117706c9e10ff420838f66599f7cd36/shr.yaml` | 45 个 |
 | 6 | `https://raw.githubusercontent.com/Cyclince/Custom_rules/11e4489ea1f6c086d39da00abd159651f4d6a0f3/Clash/Override/Clash_Custom_Override.yaml` | 40 个 |
-| 7 | `https://raw.githubusercontent.com/echs-top/proxy/38725020e9c23a9e6d12accdb194321792abf64b/mihomo.yaml` | 39 个 |
+| 7 | `https://raw.githubusercontent.com/echs-top/proxy/2645b849327050668cf749824039e0060cf62910/mihomo.yaml` | 39 个 |
 | 8 | `https://raw.githubusercontent.com/lvbibir/clash/3b0b8d9edbe970110466240314b7a6c0e04d0142/mihomo.yaml` | 35 个 |
 | 9 | `https://raw.githubusercontent.com/zhangkaiitugithub/passcro/a25d9b467de1c99339aa311472e14c443607c981/meta.yaml` | 34 个 |
 | 10 | `https://raw.githubusercontent.com/shidahuilang/SS-SSR-TG-iptables-bt/8264e55e7fc055d929fa4b7e1dc0fcfd0c41cf66/meta.yaml` | 34 个 |
@@ -22,6 +22,6 @@
 | 15 | `https://raw.githubusercontent.com/qljsyph/ATAsst/0337032523dd9ebc2e40e960956a96495766c54e/config.yaml` | 21 个 |
 | 16 | `https://raw.githubusercontent.com/dalazhi/v2ray/8db768a0432253eb0e05cba0ec781dd46924ba64/tj1.yaml` | 21 个 |
 | 17 | `https://raw.githubusercontent.com/coldwater-10/Vpnclashfa/2a654dc7a7a0990133b1e7f8626f265634691227/Archive/clash/GreenFish.yaml` | 20 个 |
-| 18 | `https://raw.githubusercontent.com/dqtx760/Proxyfree/369dc2356a01d6876462f39f02aa84f22a098f2f/Perfect-Rules/Clash_merge.yaml` | 19 个 |
-| 19 | `https://raw.githubusercontent.com/malikshi/open_clash/5c0143e16b2a2627d18594d21b016fe141e9bb39/main.yaml` | 19 个 |
-| 20 | `https://raw.githubusercontent.com/abbasdvd3/clash/9f605fa872951f5ad4666c0d6f59b8474f8d0f33/B.yaml` | 19 个 |
+| 18 | `https://raw.githubusercontent.com/malikshi/open_clash/5c0143e16b2a2627d18594d21b016fe141e9bb39/main.yaml` | 19 个 |
+| 19 | `https://raw.githubusercontent.com/abbasdvd3/clash/9f605fa872951f5ad4666c0d6f59b8474f8d0f33/B.yaml` | 19 个 |
+| 20 | `https://raw.githubusercontent.com/dqtx760/Proxyfree/369dc2356a01d6876462f39f02aa84f22a098f2f/Perfect-Rules/Clash_merge.yaml` | 19 个 |
